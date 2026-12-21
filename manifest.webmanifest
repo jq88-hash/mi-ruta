@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Mi Ruta",
+  "short_name": "Mi Ruta",
+  "description": "Carreras, gastos y balance personal para repartidores.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#fbf9f5",
+  "background_color": "#fbf9f5",
+  "icons": [
+    {"src":"./img/icon192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./img/icon512.png","sizes":"512x512","type":"image/png"},
+    {"src":"./img/maskable.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+  ]
+}
